@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "location": "Mall Road",
+        "lat": 31.5204,
+        "lng": 74.3587,
+        "status": "active"
+    },
+    {
+        "id": 2,
+        "location": "Liberty Roundabout",
+        "lat": 31.5081,
+        "lng": 74.3493,
+        "status": "active"
+    },
+    {
+        "id": 3,
+        "location": "Ferozepur Road",
+        "lat": 31.4755,
+        "lng": 74.3212,
+        "status": "active"
+    },
+    {
+        "id": 4,
+        "location": "Thokar Niaz Baig",
+        "lat": 31.4550,
+        "lng": 74.2710,
+        "status": "active"
+    },
+    {
+        "id": 5,
+        "location": "Canal Road",
+        "lat": 31.5033,
+        "lng": 74.3401,
+        "status": "active"
+    }
+]
